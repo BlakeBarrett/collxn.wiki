@@ -1,6 +1,10 @@
 Welcome to the collxn wiki!
 
 The plan is to use the [OpenSea API](https://docs.opensea.io/reference/) directly from app wherever possible.   
+
+**API Key has been requested from the Google Form here: https://docs.opensea.io/reference/request-an-api-key**  
+
+--- 
 Initial MVP research we can distill the feature set down to:
 
 | Feature |  |
