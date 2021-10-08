@@ -1,6 +1,7 @@
-Welcome to the collxn wiki!
+Welcome to the Collxn wiki!
 
 The plan is to use the [OpenSea API](https://docs.opensea.io/reference/) directly from app wherever possible.   
+The plan is also to take advantage of the Celo SDK and participate in the [Celo Make Crypto Mobile Hackathon](https://mobiledefi.devpost.com/).
 
 **API Key has been requested from the Google Form here: https://docs.opensea.io/reference/request-an-api-key**  
 
