@@ -10,14 +10,13 @@ Initial MVP research we can distill the feature set down to:
 
 | Feature |  |
 | --- | --- |
-| Login* |   • Load User record<br>  • GET user ID<br>  • GET wallet balance<br> |
+| Login*   <br>   • Login is only needed to identify the user's wallet and for sending/receiving and buying/selling assets. |   • Load User record<br>  • GET user ID<br>  • GET wallet balance<br> |
 | List NFTs for a user | https://docs.opensea.io/reference/getting-assets |
 | Load Collections for a user | https://docs.opensea.io/reference/retrieving-collections |
 | Load individual/specific NFTs | https://docs.opensea.io/reference/retrieving-a-single-asset<br>  https://docs.opensea.io/reference/retrieving-a-single-contract |
 | List NFT for Sale | https://docs.opensea.io/docs/opensea-initial-item-sale-tutorial |
 | Buy / Sell NFT | Use the Cello [Dart SDK](https://pub.dev/packages/celodart) |
 
-`* login may not be needed beyond fetching a user's wallet id.`
 
 | Object Types | |
 | --- | --- |
