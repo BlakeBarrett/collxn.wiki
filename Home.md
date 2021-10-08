@@ -14,6 +14,7 @@ Initial MVP research we can distill the feature set down to:
 | Load Collections for a user | https://docs.opensea.io/reference/retrieving-collections |
 | Load individual/specific NFTs | https://docs.opensea.io/reference/retrieving-a-single-asset<br>  https://docs.opensea.io/reference/retrieving-a-single-contract |
 | List NFT for Sale | https://docs.opensea.io/docs/opensea-initial-item-sale-tutorial |
+| Buy / Sell NFT | Use the Cello [Dart SDK](https://pub.dev/packages/celodart) |
 
 `* login may not be needed beyond fetching a user's wallet id.`
 
